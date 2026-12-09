@@ -1,6 +1,6 @@
 body {
   font-family: sans-serif;
-  color: #666;
+  color: #000000;
   background-color: #238B23;
   font-size: x-large;
   margin: 1em;
@@ -13,10 +13,20 @@ nav ul {
 }
 
 nav ul li {
+  
   display: inline-block;
   margin: 0.5em;
 }
 
 nav {
   background-color: #90BC8F;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
 }

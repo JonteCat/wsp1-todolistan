@@ -1,0 +1,7 @@
+<code>edit</code>
+
+    <form action="/todows/<%= @todo["id"]%>/update" method="post">
+        <label for="todo">todo <input type="text" name="todo_name" value="<%=@todo["name"]%>"></label>
+        <label for="description">description <input type="text" name="todo_desc" value="<%=@todo["description"]%>"></label>
+        <input type="submit">
+    </form>

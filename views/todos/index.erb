@@ -1,3 +1,22 @@
 <code>write todos</code>
 
-<h1><%= %></h1>
+
+
+<% @todos.each do |todo| %>
+<ul>
+    <li> 
+        <h1><a href="todows/<%= todo["id"] %>">
+            <%= todo["name"] %></a>
+        </h1>
+        <form action="/todows/<%=todo["id"]%>/delete" method="post">
+            <input type="submit" value="delete">
+        </form>
+        <form action="/todows/<%=todo["id"]%>/edit" method="get">
+            <input type="submit" value="edit">
+        </form>
+    </li>
+    <li> <%= todo["description"] %></li> 
+</ul>
+<% end %>
+
+<%= erb(:"todos/new") %>
